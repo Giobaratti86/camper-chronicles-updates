@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.0",
-  "apk": "Camper-Chronicles-v0.1.0.apk",
+  "versionCode": 5,
+  "versionName": "0.1.1",
+  "apk": "Camper-Chronicles-v0.1.1.apk",
   "size": 4350584,
-  "sha256": "575dc69d3a7545f7c6764bbd1a2fb00c116cf997efaa55106276289a01711993",
-  "notes": "Nuova Home, archivio viaggi e verifica aggiornamenti integrata."
+  "sha256": "23b7b111d71125834556711b9a384023218694bfa1b4818691af5baba488a5bd",
+  "notes": "Durata dei viaggi in giorni e versione installata sempre visibile. Collaudo aggiornamento in-app."
 }
