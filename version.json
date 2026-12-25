@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.3.0",
-  "apk": "Camper-Chronicles-v0.3.0.apk",
-  "size": 5469206,
-  "sha256": "d3ce464884683c5fe194a0223aefc9170587026d3ecd7457eef3d2ebde315038",
-  "notes": "Galleria a schermo intero, scorrimento tra tutte le foto e zoom. Mappa offline 0.2.2 inclusa."
+  "versionCode": 12,
+  "versionName": "0.4.0",
+  "apk": "Camper-Chronicles-v0.4.0.apk",
+  "size": 5473302,
+  "sha256": "e2b7ebc4b14d33b3b95b2f48976943406649488a3b2cb8782eee36a46a289ae1",
+  "notes": "Gestione foto dei viaggi: aggiungi, togli e imposta copertina. Galleria a schermo intero e mappa offline mantenute."
 }
