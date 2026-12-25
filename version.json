@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.0",
-  "apk": "Camper-Chronicles-v0.2.0.apk",
-  "size": 5186582,
-  "sha256": "115a1e7f4084ce02e258b967e1723bc612690b93c461a5c1b4f298dcd62b3609",
-  "notes": "Camper Chronicles Hybrid: motore Android locale e interfaccia web offline firmata, aggiornabile senza APK."
+  "versionCode": 11,
+  "versionName": "0.3.0",
+  "apk": "Camper-Chronicles-v0.3.0.apk",
+  "size": 5469206,
+  "sha256": "d3ce464884683c5fe194a0223aefc9170587026d3ecd7457eef3d2ebde315038",
+  "notes": "Galleria a schermo intero, scorrimento tra tutte le foto e zoom. Mappa offline 0.2.2 inclusa."
 }
