@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.2",
-  "apk": "Camper-Chronicles-v0.1.2.apk",
+  "versionCode": 7,
+  "versionName": "0.1.3",
+  "apk": "Camper-Chronicles-v0.1.3.apk",
   "size": 4354680,
-  "sha256": "058c76f252c3fa094b47751f17e5370a0fd228347c020d4fe7e0cb964cd6f2b9",
-  "notes": "Attiva gli aggiornamenti automatici all’apertura. Android potrà richiedere una conferma."
+  "sha256": "b1b9fdec3f46b7816d95a715322e30abecc38bb4a0f7d0f3eefd0c0d538aae22",
+  "notes": "Controllo aggiornamenti con richiesta senza cache. Collaudo installazione automatica dalla 0.1.2."
 }
