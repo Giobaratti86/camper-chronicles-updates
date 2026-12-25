@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.5.0",
-  "apk": "Camper-Chronicles-v0.5.0.apk",
+  "versionCode": 14,
+  "versionName": "0.6.0",
+  "apk": "Camper-Chronicles-v0.6.0.apk",
   "size": 5481494,
-  "sha256": "1a22272835c11fe7c28653d7525a5e471aa0d39804b8365b3fa7f96ca7a50ce0",
-  "notes": "Tag luogo automatico dai GPS offline e modificabile manualmente per ogni foto, anche a schermo intero."
+  "sha256": "552cfb4b186b3c705cd288586eca1476784a9f4b53298a66f1300a9b08035f24",
+  "notes": "Premium Dark: nero, titanio e argento in tutte le schermate, nuova icona e mappa."
 }
