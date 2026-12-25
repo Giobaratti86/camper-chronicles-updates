@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.4",
-  "apk": "Camper-Chronicles-v0.1.4.apk",
+  "versionCode": 9,
+  "versionName": "0.1.5",
+  "apk": "Camper-Chronicles-v0.1.5.apk",
   "size": 5174016,
-  "sha256": "cc45cc299d74f9ff0871b9b9896a796b2ab541129583849b307a40d04dc934c9",
-  "notes": "Mappa offline dei viaggi in Home, segnaposti GPS interattivi, zoom e apertura diretta delle foto."
+  "sha256": "8eb01f534ce7fb67251189207286f53df838bffab62e68316137a329990ac68c",
+  "notes": "Mappa offline in Home. Aggiornamenti con download automatico e conferma nell’installatore Android."
 }
