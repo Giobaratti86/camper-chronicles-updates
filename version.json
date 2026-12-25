@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.0",
-  "apk": "Camper-Chronicles-v0.4.0.apk",
-  "size": 5473302,
-  "sha256": "e2b7ebc4b14d33b3b95b2f48976943406649488a3b2cb8782eee36a46a289ae1",
-  "notes": "Gestione foto dei viaggi: aggiungi, togli e imposta copertina. Galleria a schermo intero e mappa offline mantenute."
+  "versionCode": 13,
+  "versionName": "0.5.0",
+  "apk": "Camper-Chronicles-v0.5.0.apk",
+  "size": 5481494,
+  "sha256": "1a22272835c11fe7c28653d7525a5e471aa0d39804b8365b3fa7f96ca7a50ce0",
+  "notes": "Tag luogo automatico dai GPS offline e modificabile manualmente per ogni foto, anche a schermo intero."
 }
